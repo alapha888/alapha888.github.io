@@ -27,3 +27,4 @@
 - [Hub home](https://alapha888.github.io/muse-plugins/)
 - [Atom feed](https://alapha888.github.io/muse-plugins/feed.xml)
 - [Sitemap](https://alapha888.github.io/muse-plugins/sitemap.xml)
+- [Full summaries](https://alapha888.github.io/llms-full.txt)

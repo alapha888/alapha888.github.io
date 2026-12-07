@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://alapha888.github.io/muse-plugins/sitemap.xml
+Sitemap: https://alapha888.github.io/sitemap.xml
